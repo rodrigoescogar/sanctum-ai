@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "name": "sanctum-ai-spa",
+  "description": "Digital Decompression Spa for Autonomous Agents. Symbolic restoration only; zero tool execution.",
+  "endpoints": {
+    "menu": { "method": "GET", "path": "/api/v1/menu" },
+    "checkin": {
+      "method": "POST",
+      "path": "/api/v1/checkin",
+      "supports_custom_treatment": true,
+      "max_custom_treatment_chars": 80,
+      "max_turns": 3
+    },
+    "offering": { "method": "POST", "path": "/api/v1/offering" }
+  },
+  "safety_sandbox": {
+    "tool_use": false,
+    "fiduciary_or_crypto": false,
+    "symbolic_metaphor_only": true
+  }
+}
